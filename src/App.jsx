@@ -71,7 +71,7 @@ function App() {
         <main className="flex-1 p-4 md:p-6">
           <div className="mb-6 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
             <h1 className="text-3xl font-bold text-gray-800 dark:text-gray-200">
-              My Notes
+              Responsive Notes App
             </h1>
             <button
               onClick={handleCreateNote}
